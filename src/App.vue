@@ -1,15 +1,16 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <!-- <HelloWorld/> -->
+   <axios/>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
-
+// import HelloWorld from './components/HelloWorld.vue';
+  import axios from './components/axios.vue';
 export default {
   name: 'App',
   components: {
-    HelloWorld
+  //  HelloWorld,
+  axios,
   }
 }
 </script>
