@@ -1,16 +1,22 @@
 <template>
   <!-- <HelloWorld/> -->
-   <axios/>
+   <!-- <axiosbasic/> -->
+  <cors/>
+   <!-- <axiosPluss/> -->
 </template>
 
 <script>
 // import HelloWorld from './components/HelloWorld.vue';
-  import axios from './components/axios.vue';
+// import axios from './components/axiosbasic.vue';
+// import axiosPluss from './components/axiosPluss.vue';
+import cors from './components/cors.vue';
 export default {
   name: 'App',
   components: {
   //  HelloWorld,
-  axios,
+  // axiosbasic,
+  // axiosPluss,
+  cors,
   }
 }
 </script>

@@ -1,7 +1,7 @@
 ﻿import axios from "axios";
-import { error } from "console";
+// import { error } from "console";
 import querystring from 'querystring';
-const timeout = create.axios({
+const timeout = axios.create({
     timeout:3000
 })
 const errorHandle = (status,info)=>{
@@ -35,7 +35,7 @@ export default timeout;
 timeout.interceptors.request.use(
     (config)=>{
         alert("请求成功");
-        window.location.href="https://www.baidu.com";
+        // window.location.href="https://www.baidu.com";
         return config;//包含网络请求的所有信息
     },
     (error)=>{
@@ -45,14 +45,14 @@ timeout.interceptors.request.use(
     },
 )
 //befor get data
-timeout.interceptor.response.uer(
+    timeout.interceptors.response.use(
     response=>{
        return response.status===200? Promise.resolve(response):Promise.reject(response);
     },
     error=>{
         const { response } = error;
         //错误处理乃重中之重
-        return errorHandle(response.status,response.info);
+        errorHandle(response.status,response.info);
 
     }
 )
